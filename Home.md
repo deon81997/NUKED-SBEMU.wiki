@@ -22,6 +22,8 @@ MIDI music through an emulated **Roland SC-55** (Nuked-SC55, your own ROM dumps)
 **MT-32 / CM-32L** or a **real synth on a USB MIDI cable**.
 On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks in DOS, a 3D menu and a MIDI player.
 
+> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> **AWE32 / AWE64 edition:** want a Sound Blaster AWE32 (EMU8000 wavetable at 620h) too? Get [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE).
+
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Start here!!
 
 | | Page | What's on it |
