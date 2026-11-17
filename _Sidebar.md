@@ -1,7 +1,8 @@
 <div align="center"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/port220-small.gif" width="80" alt="Port 220"><br><b>~ NUKED SB-EMU ~</b></div>
 
 - [[Home]]
-- [[Quick Start]]
+- [[Install in DOS (Quick Start)|Quick Start]]
+- [[Windows 98]] <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
 - [[Sound Cards]]
 - [[Synths]]
 - [[USB]]
@@ -13,6 +14,10 @@
 - [[Troubleshooting]]
 - [[Tested Hardware]]
 - [[FAQ]]
+- [[Changelog]]
 - [[Credits]]
+
+**The other line:**
+- [AWE32 / AWE64 edition](https://github.com/deon81997/NUKED-SBEMU-AWE/wiki)
 
 <div align="center"><a href="https://github.com/deon81997/NUKED-SBEMU/releases"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a><br><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-dos.gif" alt="DOS"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-sc55.gif" alt="SC-55"></div>
