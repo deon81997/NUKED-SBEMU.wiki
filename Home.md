@@ -24,11 +24,31 @@ On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks i
 
 > <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> **AWE32 / AWE64 edition:** want a Sound Blaster AWE32 (EMU8000 wavetable at 620h) too? Get [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE).
 
+## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Newest version: beta.130-w98.8 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
+
+<a href="https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a> **[NUKED-SB-EMU-1.0.0-beta.130-w98.8-usb.zip](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb)** (DOS pack + Windows 98 part). What changed: [[Changelog]].
+`beta.130-w98.8` is DOS **beta.130** with the Windows 98 part caught up to it (tray "MIDI to", `SC55W /MOUT`, `/VER`, MPU-401 intelligent mode, SC-55 low-pass, pad key filters).
+
+**Which one??** [NUKED-SBEMU](https://github.com/deon81997/NUKED-SBEMU) = the main line (SC-55 / MT-32 / General MIDI pack) · [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE) = the AWE32 / AWE64 line (the same pack plus an emulated EMU8000 at 620h).
+
+## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Quick start!!
+
+```text
+  1. Unzip, copy NUKEDSB to the hard disk, run SETUP there (in DOS).
+  2. Put your own SC-55 ROM dumps in C:\SC55\ROMS (or use a SoundFont).
+  3. Restart in MS-DOS mode, run C:\SC55\MENU (Automatic setup), then C:\SC55\SC55.BAT.
+  4. In the game's setup: Sound Blaster 16 at 220 / IRQ 7 / DMA 1 / 5, General MIDI at 330.
+  5. Windows 98 too? Run SETUP98.BAT and restart Windows.
+```
+
+Step by step: [[Quick Start]] (DOS) and [[Windows 98]].
+
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Start here!!
 
 | | Page | What's on it |
 |:---:|---|---|
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-crate.gif" width="32" alt="*"> | [[Quick Start]] | install, first boot, SC55 / SC55JEM / HYBRID |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-win98.gif" width="32" alt="*"> | [[Windows 98]] | DOS boxes, the "NUKED SB-EMU" MIDI device, tray "MIDI to", /VER |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-speaker.gif" width="32" alt="*"> | [[Sound Cards]] | every PCI chip SBEMU drives, Audigy S/PDIF |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-sc55.gif" width="32" alt="*"> | [[Synths]] | SC-55, MT-32, SoundFonts, USB MIDI, /MOUT switching |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-gamepad.gif" width="32" alt="*"> | [[USB]] | pads, keyboard, mouse, sticks, controllers |
@@ -40,6 +60,7 @@ On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks i
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-book.gif" width="32" alt="*"> | [[Troubleshooting]] | fixes by symptom |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-laptop.gif" width="32" alt="*"> | [[Tested Hardware]] | the real PCs every build runs on |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-trophy.gif" width="32" alt="*"> | [[FAQ]] | quick answers |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-scroll.gif" width="32" alt="*"> | [[Changelog]] | every release, one line each |
 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-claude.gif" width="32" alt="*"> | [[Credits]] | who made what |
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Get it!!
