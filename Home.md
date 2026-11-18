@@ -24,10 +24,10 @@ On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks i
 
 > <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> **AWE32 / AWE64 edition:** want a Sound Blaster AWE32 (EMU8000 wavetable at 620h) too? Get [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE).
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Newest version: beta.130-w98.8 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
+## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Newest version: beta.130-w98.10 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
 
-<a href="https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a> **[NUKED-SB-EMU-1.0.0-beta.130-w98.8-usb.zip](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb)** (DOS pack + Windows 98 part). What changed: [[Changelog]].
-`beta.130-w98.8` is DOS **beta.130** with the Windows 98 part caught up to it (tray "MIDI to", `SC55W /MOUT`, `/VER`, MPU-401 intelligent mode, SC-55 low-pass, pad key filters).
+<a href="https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.10-usb"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a> **[NUKED-SB-EMU-1.0.0-beta.130-w98.10-usb.zip](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.10-usb)** (DOS pack + Windows 98 part). What changed: [[Changelog]].
+`beta.130-w98.10` is DOS **beta.130** with the Windows 98 part caught up to it (tray "MIDI to", `SC55W /MOUT`, `/VER`, MPU-401 intelligent mode, SC-55 low-pass, pad key filters) and the serial debug link in Windows 98 (`SC55W /DBG:COM1`, free even when on).
 
 **Which one??** [NUKED-SBEMU](https://github.com/deon81997/NUKED-SBEMU) = the main line (SC-55 / MT-32 / General MIDI pack) · [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE) = the AWE32 / AWE64 line (the same pack plus an emulated EMU8000 at 620h).
 
