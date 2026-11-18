@@ -1,26 +1,21 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-claude.gif" alt="*"> <b><big>~ Credits ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-claude.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Credits ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Built With Claude!! Thanks to my friends!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Built with Claude, standing on the shoulders of giants</i>
 
 </div>
 
-
 <div align="center"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/vox-claude.gif" width="120" alt="Claude"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/port220-small.gif" width="96" alt="Port 220"></div>
 
-**Credit where it's due!!** NUKED SB-EMU stands on the shoulders of giants: **crazii**'s
+**Credit where it's due.** NUKED SB-EMU stands on the shoulders of giants: **crazii**'s
 [SBEMU](https://github.com/crazii/SBEMU), **nukeykt**'s [Nuked-SC55](https://github.com/nukeykt/Nuked-SC55) and
 Nuked-OPL3 (with **J.C. Moyer**'s backend fork and **Tony Gies**'s fast OPL3), the **Munt** team, **Attila Padar**'s
 MPXPlay drivers, **Japheth**'s HX and Jemm, **vorvek**'s uCDD and everyone below.
 Everything new on top of them was written by **Claude**, Anthropic's AI: the code, the bug hunting, the emulated
 test PCs, the docs and Port 220. My part was the ideas, the direction and the testing on my own PCs.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Built into SBEMU.EXE
+## Built into SBEMU.EXE
 
 | Part | Authors | Licence |
 |---|---|---|
@@ -38,7 +33,7 @@ test PCs, the docs and Port 220. My part was the ideas, the direction and the te
 | USB host for pads, keyboard and mouse | written for this pack; UHCI / OHCI after [USBDDOS](https://github.com/crazii/USBDDOS) (**crazii**), xHCI bring-up after [xhci98](https://github.com/yeokm1/xhci98) (**Yeo Kheng Meng**), pad layout after Linux `xpad.c` | GPL-2.0 |
 | Terminus font | **Dimitar Zhekov** | OFL-1.1 |
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Shipped in the zip
+## Shipped in the zip
 
 | Program | Authors | Licence |
 |---|---|---|
@@ -50,7 +45,7 @@ test PCs, the docs and Port 220. My part was the ideas, the direction and the te
 | XCDROM | **Jack R. Ellis** | GPL |
 | [CuteMouse](https://cutemouse.sourceforge.net/) 2.1b4 | **Nagy Daniel**, **Arkady V. Belousov**, **Eric Auer** and contributors | GPL-2.0 |
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> The characters
+## The characters
 
 | Who | Authors | Licence |
 |---|---|---|
