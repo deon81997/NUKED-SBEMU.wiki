@@ -1,86 +1,81 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-scroll.gif" alt="*"> <b><big>~ Changelog ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-scroll.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Changelog ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Every release, one line each!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Every release, one line each</i>
 
 </div>
 
-
-Newest first. Each version links to its GitHub release (zip + notes); the full story is in the README's "What's NEW!!" and the release notes.
+Newest first. Each version links to its GitHub release (zip + notes); the full story is in the README's "What's New" and the release notes.
 
 `beta.NN` = DOS pack release; `beta.NN-w98.M` = Windows 98 part release on top of DOS beta.NN. The AWE32 / AWE64 line has [its own changelog](https://github.com/deon81997/NUKED-SBEMU-AWE/wiki/Changelog).
 
 | Release | Date | What's new |
 |---|---|---|
-| [beta.130-w98.10](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.10-usb) | 2026-11-17 | The Windows 98 debug link costs nothing, even when it is on!! |
-| [beta.130-w98.9](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.9-usb) | 2026-11-17 | Watch Windows 98 live over a serial cable too!! |
-| [beta.130-w98.8](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb) | 2026-11-16 | Windows 98 catches up with DOS!! |
-| [beta.130](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-usb) | 2026-11-15 | No more stuck right arrow in Duke 3D!! |
-| [beta.129](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.129-usb) | 2026-11-15 | No more loud blast when you switch MIDI output!! |
-| [beta.128](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.128-usb) | 2026-11-15 | See what your USB MIDI cable is doing!! |
-| [beta.127](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.127-usb) | 2026-11-15 | Watch SBEMU live over a serial cable!! |
-| [beta.126](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.126-usb) | 2026-11-15 | Digital out on the Sound Blaster Audigy!! |
-| [beta.125](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.125-usb) | 2026-11-14 | No more random key presses in games!! |
-| [beta.124](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.124-usb) | 2026-11-14 | Faster VESA games!! |
-| [beta.123](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.123-usb) | 2026-11-14 | Switch MIDI output without a restart!! |
-| [beta.122](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.122-usb) | 2026-11-14 | USB MIDI plays the right notes!! |
-| [beta.121](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.121-usb) | 2026-11-14 | Faster 3D pictures!! |
-| [beta.120](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.120-usb) | 2026-11-14 | No more freeze with SATA in Enhanced mode!! |
-| [beta.119](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.119-usb) | 2026-11-14 | No more freeze with an Audigy!! |
-| [beta.118](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.118-usb) | 2026-11-14 | MENU knows when SBEMU is loaded!! |
-| [beta.117](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.117-usb) | 2026-11-14 | Disc swaps show at once!! |
-| [beta.116](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.116-usb) | 2026-11-14 | Every program tells you its version!! |
-| [beta.115](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.115-usb) | 2026-11-14 | CD music just works, and SBEMU can't go silent anymore!! |
-| [beta.114](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.114-usb) | 2026-11-13 | A USB MIDI cable can no longer freeze your PC!! |
-| [beta.113](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.113-usb) | 2026-11-13 | MENU in 3D everywhere, plus bug-hunt fixes!! |
-| [beta.112](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.112-usb) | 2026-11-13 | USB sticks on USB 3 ports, and sticks plugged in later get every letter!! |
-| [beta.111](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.111-usb) | 2026-11-13 | Every menu entry checked, install and uninstall leave no trace!! |
-| [beta.99](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.99-usb) | 2026-11-13 | MIDPLAY's 3D view gets looks, themes and players!! |
-| [beta.110](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.110-usb) | 2026-11-13 | Two USB 2.0 controllers at once!! |
-| [beta.109](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.109-usb) | 2026-11-13 | Cleaner SC-55 sound at every output rate!! |
-| [beta.108](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.108-usb) | 2026-11-13 | Your real synth over USB!! |
-| [beta.107](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.107-usb) | 2026-11-13 | Checked in Windows 98 and MS-DOS 7.1!! |
-| [beta.106](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.106-usb) | 2026-11-13 | SBEMU gets a flight recorder!! |
-| [beta.105](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.105-usb) | 2026-11-13 | Pick your MIDI port in MIDPLAY!! |
-| [beta.104](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.104-usb) | 2026-11-13 | A checklist for real PCs!! |
-| [beta.103](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.103-usb) | 2026-11-13 | Music first on small PCs!! |
-| [beta.102](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.102-usb) | 2026-11-13 | USB keyboard and mouse: safer in the 3D screens!! |
-| [beta.101](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.101-usb) | 2026-11-13 | MIDPLAY plays game music and gets new tricks!! |
-| [beta.100](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.100-usb) | 2026-11-13 | MIDPLAY's 3D view, rock solid!! |
-| [beta.98](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.98-usb) | 2026-11-12 | USB sticks after "Restart in MS-DOS mode"!! |
-| [beta.97](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.97-usb) | 2026-11-12 | USB sticks, the easy way!! |
-| [beta.96](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.96-usb) | 2026-11-12 | MIDPLAY in any screen mode!! |
-| [beta.95](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.95-usb) | 2026-11-11 | USB drives stay put!! |
-| [beta.94](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.94-usb) | 2026-11-11 | USB sticks get a DOS drive letter!! |
-| [beta.93](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.93-usb) | 2026-11-11 | USB sticks, first step!! |
-| [beta.92](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.92-usb) | 2026-11-11 | An empty CD drive no longer freezes the PC!! |
-| [beta.91-w98.7](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.91-w98.7-usb) | 2026-11-10 | Windows 98 to DOS, cleaned up!! |
-| [beta.91](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.91-usb) | 2026-11-10 | CD games from MENU find the right disc!! |
-| [beta.90-w98.6](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.90-w98.6-usb) | 2026-11-10 | Windows 98 catches up with DOS!! |
-| [beta.89-w98.5](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.89-w98.5-usb) | 2026-11-10 | Blood sounds right in Windows 98!! |
-| [beta.89](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.89-usb) | 2026-11-10 | The SC-55 needs 11-14% less CPU, same sound bit for bit!! |
-| [beta.88](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.88-usb) | 2026-11-10 | The 3D menus get a 90s glow-up!! |
-| [beta.87](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.87-usb) | 2026-11-10 | Cleaner 3D screens!! |
-| [beta.86](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.86-usb) | 2026-11-10 | Snappier 3D menus, and the version on screen!! |
-| [beta.85](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.85-usb) | 2026-11-10 | MIDPLAY's 3D view, 3x smoother!! |
-| [beta.84](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.84-usb) | 2026-11-10 | A hidden bug squashed: 3D games and SBEMU get along!! |
-| [beta.83](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.83-usb) | 2026-11-10 | MIDPLAY, the MIDI player, made over!! |
-| [beta.82](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.82-usb) | 2026-11-10 | Virtual CDs work like a real disc!! |
-| [beta.81-w98.4](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.81-w98.4-usb) | 2026-11-10 | Lighter on your CPU!! |
-| [beta.80-w98.3](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.80-w98.3-usb) | 2026-11-10 | Joysticks EVERYWHERE in Windows 98!! |
-| [beta.80](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.80-usb) | 2026-11-09 | Hold the button, the key repeats!! |
-| [beta.79](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.79-usb) | 2026-11-09 | Your pad presses the keys in plain DOS too!! |
-| [beta.78](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.78-usb) | 2026-11-09 | The USB mouse behaves!! |
-| [beta.77-w98.2](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.77-w98.2-usb) | 2026-11-09 | Your pad presses the keys!! |
-| [beta.77](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.77-usb) | 2026-11-09 | SETTINGS, CD images and GAMETEST in 3D!! |
-| [beta.76-w98.1](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.76-w98.1-usb) | 2026-11-09 | Xbox 360 pads in Windows 98!! |
+| [beta.130-w98.10](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.10-usb) | 2026-11-17 | The Windows 98 debug link costs nothing, even when it is on. |
+| [beta.130-w98.9](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.9-usb) | 2026-11-17 | Watch Windows 98 live over a serial cable too. |
+| [beta.130-w98.8](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb) | 2026-11-16 | Windows 98 catches up with DOS. |
+| [beta.130](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-usb) | 2026-11-15 | No more stuck right arrow in Duke 3D. |
+| [beta.129](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.129-usb) | 2026-11-15 | No more loud blast when you switch MIDI output. |
+| [beta.128](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.128-usb) | 2026-11-15 | See what your USB MIDI cable is doing. |
+| [beta.127](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.127-usb) | 2026-11-15 | Watch SBEMU live over a serial cable. |
+| [beta.126](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.126-usb) | 2026-11-15 | Digital out on the Sound Blaster Audigy. |
+| [beta.125](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.125-usb) | 2026-11-14 | No more random key presses in games. |
+| [beta.124](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.124-usb) | 2026-11-14 | Faster VESA games. |
+| [beta.123](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.123-usb) | 2026-11-14 | Switch MIDI output without a restart. |
+| [beta.122](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.122-usb) | 2026-11-14 | USB MIDI plays the right notes. |
+| [beta.121](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.121-usb) | 2026-11-14 | Faster 3D pictures. |
+| [beta.120](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.120-usb) | 2026-11-14 | No more freeze with SATA in Enhanced mode. |
+| [beta.119](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.119-usb) | 2026-11-14 | No more freeze with an Audigy. |
+| [beta.118](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.118-usb) | 2026-11-14 | MENU knows when SBEMU is loaded. |
+| [beta.117](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.117-usb) | 2026-11-14 | Disc swaps show at once. |
+| [beta.116](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.116-usb) | 2026-11-14 | Every program tells you its version. |
+| [beta.115](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.115-usb) | 2026-11-14 | CD music just works, and SBEMU can't go silent anymore. |
+| [beta.114](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.114-usb) | 2026-11-13 | A USB MIDI cable can no longer freeze your PC. |
+| [beta.113](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.113-usb) | 2026-11-13 | MENU in 3D everywhere, plus bug-hunt fixes. |
+| [beta.112](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.112-usb) | 2026-11-13 | USB sticks on USB 3 ports, and sticks plugged in later get every letter. |
+| [beta.111](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.111-usb) | 2026-11-13 | Every menu entry checked, install and uninstall leave no trace. |
+| [beta.99](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.99-usb) | 2026-11-13 | MIDPLAY's 3D view gets looks, themes and players. |
+| [beta.110](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.110-usb) | 2026-11-13 | Two USB 2.0 controllers at once. |
+| [beta.109](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.109-usb) | 2026-11-13 | Cleaner SC-55 sound at every output rate. |
+| [beta.108](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.108-usb) | 2026-11-13 | Your real synth over USB. |
+| [beta.107](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.107-usb) | 2026-11-13 | Checked in Windows 98 and MS-DOS 7.1. |
+| [beta.106](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.106-usb) | 2026-11-13 | SBEMU gets a flight recorder. |
+| [beta.105](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.105-usb) | 2026-11-13 | Pick your MIDI port in MIDPLAY. |
+| [beta.104](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.104-usb) | 2026-11-13 | A checklist for real PCs. |
+| [beta.103](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.103-usb) | 2026-11-13 | Music first on small PCs. |
+| [beta.102](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.102-usb) | 2026-11-13 | USB keyboard and mouse: safer in the 3D screens. |
+| [beta.101](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.101-usb) | 2026-11-13 | MIDPLAY plays game music and gets new tricks. |
+| [beta.100](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.100-usb) | 2026-11-13 | MIDPLAY's 3D view, rock solid. |
+| [beta.98](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.98-usb) | 2026-11-12 | USB sticks after "Restart in MS-DOS mode". |
+| [beta.97](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.97-usb) | 2026-11-12 | USB sticks, the easy way. |
+| [beta.96](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.96-usb) | 2026-11-12 | MIDPLAY in any screen mode. |
+| [beta.95](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.95-usb) | 2026-11-11 | USB drives stay put. |
+| [beta.94](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.94-usb) | 2026-11-11 | USB sticks get a DOS drive letter. |
+| [beta.93](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.93-usb) | 2026-11-11 | USB sticks, first step. |
+| [beta.92](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.92-usb) | 2026-11-11 | An empty CD drive no longer freezes the PC. |
+| [beta.91-w98.7](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.91-w98.7-usb) | 2026-11-10 | Windows 98 to DOS, cleaned up. |
+| [beta.91](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.91-usb) | 2026-11-10 | CD games from MENU find the right disc. |
+| [beta.90-w98.6](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.90-w98.6-usb) | 2026-11-10 | Windows 98 catches up with DOS. |
+| [beta.89-w98.5](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.89-w98.5-usb) | 2026-11-10 | Blood sounds right in Windows 98. |
+| [beta.89](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.89-usb) | 2026-11-10 | The SC-55 needs 11-14% less CPU, same sound bit for bit. |
+| [beta.88](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.88-usb) | 2026-11-10 | The 3D menus get a 90s glow-up. |
+| [beta.87](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.87-usb) | 2026-11-10 | Cleaner 3D screens. |
+| [beta.86](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.86-usb) | 2026-11-10 | Snappier 3D menus, and the version on screen. |
+| [beta.85](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.85-usb) | 2026-11-10 | MIDPLAY's 3D view, 3x smoother. |
+| [beta.84](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.84-usb) | 2026-11-10 | A hidden bug squashed: 3D games and SBEMU get along. |
+| [beta.83](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.83-usb) | 2026-11-10 | MIDPLAY, the MIDI player, made over. |
+| [beta.82](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.82-usb) | 2026-11-10 | Virtual CDs work like a real disc. |
+| [beta.81-w98.4](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.81-w98.4-usb) | 2026-11-10 | Lighter on your CPU. |
+| [beta.80-w98.3](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.80-w98.3-usb) | 2026-11-10 | Joysticks EVERYWHERE in Windows 98. |
+| [beta.80](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.80-usb) | 2026-11-09 | Hold the button, the key repeats. |
+| [beta.79](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.79-usb) | 2026-11-09 | Your pad presses the keys in plain DOS too. |
+| [beta.78](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.78-usb) | 2026-11-09 | The USB mouse behaves. |
+| [beta.77-w98.2](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.77-w98.2-usb) | 2026-11-09 | Your pad presses the keys. |
+| [beta.77](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.77-usb) | 2026-11-09 | SETTINGS, CD images and GAMETEST in 3D. |
+| [beta.76-w98.1](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.76-w98.1-usb) | 2026-11-09 | Xbox 360 pads in Windows 98. |
 | [beta.76](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.76-usb) | 2026-11-09 | USB mouse works next to the touchpad without JEMM |
-| [beta.75](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.75-usb) | 2026-11-09 | Joysticks in DOS boxes!! |
+| [beta.75](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.75-usb) | 2026-11-09 | Joysticks in DOS boxes. |
 | [beta.74](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.74-usb) | 2026-11-09 | Windows 98 part - faster SC-55 core, CPU credit, boot delay, freeze guard |
 | [beta.73](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.73-usb) | 2026-11-09 | SBEMU starts twice as fast, ROM cache and start-screen fixes |
 | [beta.72](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.72-usb) | 2026-11-09 | F3 style in every program, MIDPLAY 3D view |
