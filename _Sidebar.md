@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Install in DOS (Quick Start)|Quick Start]]
-- [[Windows 98]] <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
+- [[Windows 98]]
 - [[Sound Cards]]
 - [[Synths]]
 - [[USB]]
@@ -20,4 +20,4 @@
 **The other line:**
 - [AWE32 / AWE64 edition](https://github.com/deon81997/NUKED-SBEMU-AWE/wiki)
 
-<div align="center"><a href="https://github.com/deon81997/NUKED-SBEMU/releases"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a><br><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-dos.gif" alt="DOS"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-sc55.gif" alt="SC-55"></div>
+<div align="center"><a href="https://github.com/deon81997/NUKED-SBEMU/releases"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a></div>
