@@ -17,6 +17,8 @@ Newest first. Each version links to its GitHub release (zip + notes); the full s
 
 | Release | Date | What's new |
 |---|---|---|
+| [beta.130-w98.10](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.10-usb) | 2026-11-17 | The Windows 98 debug link costs nothing, even when it is on!! |
+| [beta.130-w98.9](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.9-usb) | 2026-11-17 | Watch Windows 98 live over a serial cable too!! |
 | [beta.130-w98.8](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-w98.8-usb) | 2026-11-16 | Windows 98 catches up with DOS!! |
 | [beta.130](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.130-usb) | 2026-11-15 | No more stuck right arrow in Duke 3D!! |
 | [beta.129](https://github.com/deon81997/NUKED-SBEMU/releases/tag/v1.0.0-beta.129-usb) | 2026-11-15 | No more loud blast when you switch MIDI output!! |
